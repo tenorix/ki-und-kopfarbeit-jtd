@@ -1,6 +1,6 @@
- ---
-title: Chatbots richtig nutzen
-layout: post
+---
+title: Configuration
+nav_order: 2
 ---
 
 
