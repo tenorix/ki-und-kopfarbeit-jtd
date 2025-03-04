@@ -2,6 +2,7 @@
 layout: home
 title: Home
 permalink: /
+nav_order: 1
 ---
 
 # Mit KI zum nächsten Level - vom Fachexperten zum Gestalter und Entscheider
