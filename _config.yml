@@ -4,13 +4,15 @@ theme: just-the-docs
 
 url: https://tenorix.github.io/ki-und-kopfarbeit
 
-# Navigation (for Just the Docs theme)
-nav_order: true
-nav:
-  - title: "Home"
-    url: /
-  - title: "Foo Page"
-    url: /050-chatbots-richtig-nutzen/
+permalink: pretty
+
+defaults:
+  - scope:
+      path: "" # an empty string here means all files in the project
+      type: "pages"
+    values:
+      layout: "default"
+
 
 aux_links:
   Template Repository: https://github.com/just-the-docs/just-the-docs-template
