@@ -1,8 +1,10 @@
 ---
 layout: home
-title: Mit KI zum nächsten Level - vom Fachexperten zum Gestalter und Entscheider
+title: Home
 permalink: /
 ---
+
+# Mit KI zum nächsten Level - vom Fachexperten zum Gestalter und Entscheider
 
 Durch KI verändert sich die Arbeitswelt rasant. Als Ingenieur, Entwickler, Projektleiter oder Produktmanager müssen wir uns immer weniger mit Details aufhalten. Dafür müssen wir aber umso mehr den Überblick behalten, Probleme für das Management verständlich aufbereiten und strategische Entscheidungen treffen. Genau das fällt vielen Fachexperten schwer.
 
